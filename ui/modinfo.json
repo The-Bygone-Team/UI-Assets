@@ -1,0 +1,35 @@
+{
+  "id": "U.I.",
+  "name": "UI",
+  "version": "0.2.0",
+  "authors": "StyxNStonez",
+  "description": "A mod held together by duct tape, gorilla glue, hopes, and dreams. Would love to expand on this but I'd need proper coders to help with that.",
+  "requirements": [
+    "slime-cubed.slugbase",
+    "watcher",
+    "moreslugcats",
+    "magica.extendedslugbasefeatures",
+    "magica.hookinglibrary",
+    "rwremix",
+    "reclaimingentropycontinued",
+    "customslugcatutils",
+    "fisobs"
+  ],
+  "requirements_names": [
+    "SlugBase",
+    "The Watcher",
+    "More Slugcats Expansion",
+    "Extended Slugbase Features",
+    "Hooking Library",
+    "Rain World Remix",
+    "Reclaiming Entropy: Continued - A Post-Saint Worldstate",
+    "Custom Slugcat Utils",
+    "Fisobs"
+  ],
+  "tags": [
+    "Custom Slugcat",
+    "Campaigns",
+    "Downpour",
+    "Watcher"
+  ]
+}
