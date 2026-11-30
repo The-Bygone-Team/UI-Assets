@@ -1,0 +1,30 @@
+name: Validate
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate-json:
+    name: Validate JSON
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Parse every JSON file
+        shell: python
+        run: |
+          import glob, json, sys
+          files = glob.glob("**/*.json", recursive=True)
+          failed = 0
+          for f in files:
+              try:
+                  with open(f, encoding="utf-8-sig") as fh:
+                      json.load(fh)
+              except Exception as e:
+                  failed += 1
+                  print(f"::error file={f}::{e}")
+          print(f"Checked {len(files)} files, {failed} invalid")
+          sys.exit(1 if failed else 0)
