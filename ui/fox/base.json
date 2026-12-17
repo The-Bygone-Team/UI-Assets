@@ -672,7 +672,6 @@
   "color_tail": "979797",
   "color_head": "979797",
   "color_leg_lower": "545454",
-  "icon_color": "B4B0BC",
   "pounce_route_enabled": true,
   "pounce_route_goal_seed_radius_tiles": 6.0,
   "hop_enabled": false,

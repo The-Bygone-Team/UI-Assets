@@ -21,7 +21,6 @@
   "color_tail": "270025",
   "color_head": "3B0034",
   "color_leg_lower": "0B0011",
-  "icon_color": "3B0034",
   "tiles": {
     "floor": {
       "resistance": 1.0,

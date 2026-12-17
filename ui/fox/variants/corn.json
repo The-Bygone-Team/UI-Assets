@@ -489,7 +489,6 @@
   "color_tail": "FFC538",
   "color_head": "E8BD55",
   "color_leg_lower": "82631C",
-  "icon_color": "E6BB54",
   "swim_speed": 0.3,
   "flank_enabled": true,
   "flank_block_enabled": true,

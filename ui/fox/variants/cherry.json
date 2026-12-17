@@ -403,7 +403,6 @@
   "color_tail": "FF0000",
   "color_head": "FF0000",
   "color_leg_lower": "240A0A",
-  "icon_color": "E03018",
   "carry_max_mass_ratio": 0.35,
   "base_speed": 3.66,
   "speed_corridor": 0.71,

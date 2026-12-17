@@ -441,7 +441,6 @@
   "color_tail": "FF1400",
   "color_head": "FFFFFF",
   "color_leg_lower": "E7E7E7",
-  "icon_color": "D8D8D8",
   "camo_enabled": true,
   "camo_blend_max": 1.0,
   "bait_wait_max_ticks": 0,

@@ -370,6 +370,5 @@
   "pheromone_enabled": true,
   "color_tail": "E7E7E7",
   "color_head": "FFFFFF",
-  "color_leg_lower": "E7E7E7",
-  "icon_color": "D8D8D8"
+  "color_leg_lower": "E7E7E7"
 }

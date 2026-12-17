@@ -1,0 +1,194 @@
+{
+ "frames": {
+  "PillowMoss_1.png": {
+   "frame": {
+    "x": 2,
+    "y": 23,
+    "w": 6,
+    "h": 5
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 6,
+    "h": 5
+   },
+   "sourceSize": {
+    "w": 6,
+    "h": 5
+   }
+  },
+  "PillowMoss_2.png": {
+   "frame": {
+    "x": 0,
+    "y": 2,
+    "w": 10,
+    "h": 6
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 10,
+    "h": 6
+   },
+   "sourceSize": {
+    "w": 10,
+    "h": 6
+   }
+  },
+  "PillowMoss_3.png": {
+   "frame": {
+    "x": 0,
+    "y": 12,
+    "w": 10,
+    "h": 9
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 10,
+    "h": 9
+   },
+   "sourceSize": {
+    "w": 10,
+    "h": 9
+   }
+  },
+  "PillowMoss_4.png": {
+   "frame": {
+    "x": 11,
+    "y": 23,
+    "w": 22,
+    "h": 5
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 22,
+    "h": 5
+   },
+   "sourceSize": {
+    "w": 22,
+    "h": 5
+   }
+  },
+  "PillowMoss_5.png": {
+   "frame": {
+    "x": 11,
+    "y": 0,
+    "w": 23,
+    "h": 8
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 23,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 23,
+    "h": 8
+   }
+  },
+  "PillowMoss_6.png": {
+   "frame": {
+    "x": 11,
+    "y": 9,
+    "w": 23,
+    "h": 12
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 23,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 23,
+    "h": 12
+   }
+  },
+  "PillowMoss_Corner1.png": {
+   "frame": {
+    "x": 35,
+    "y": 22,
+    "w": 6,
+    "h": 6
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 6,
+    "h": 6
+   },
+   "sourceSize": {
+    "w": 6,
+    "h": 6
+   }
+  },
+  "PillowMoss_Corner2.png": {
+   "frame": {
+    "x": 35,
+    "y": 1,
+    "w": 9,
+    "h": 7
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 9,
+    "h": 7
+   },
+   "sourceSize": {
+    "w": 9,
+    "h": 7
+   }
+  },
+  "PillowMoss_Corner3.png": {
+   "frame": {
+    "x": 35,
+    "y": 10,
+    "w": 9,
+    "h": 11
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 9,
+    "h": 11
+   },
+   "sourceSize": {
+    "w": 9,
+    "h": 11
+   }
+  }
+ },
+ "meta": {
+  "version": "1.0",
+  "image": "pillow_moss.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 44,
+   "h": 28
+  },
+  "scale": "1"
+ }
+}
